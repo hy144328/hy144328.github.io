@@ -71,5 +71,7 @@ Hence, let me compare `just` and `task` in a few categories:
 On paper, it is basically a tie.
 My gut tells me to go with `just` for now.
 I like the more narrow scope, and the Makefile-like syntax. (no YAML!)
-`just` and Makefiles are not mutually exclusive, either.
+Unfortunately, `just` has no mechanism to cache executions.
+This means that I have to put extra effort into idempotent tasks.
+But `just` and Makefiles are not mutually exclusive, either.
 I am looking forward to exploring this set-up for LaTeX and Typst projects.
