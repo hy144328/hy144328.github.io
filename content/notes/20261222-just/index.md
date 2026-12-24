@@ -36,7 +36,7 @@ However, when I started to draft the necessary changes to the plumbing, I have f
 `.PHONY` targets whenever the outcome is not an artifact; `sh` as default shell; no `pipefail` by default; `$` for Makefile variables and `$$` for shell variables; no `.env` file import; and so on.
 
 As a build tool, I had already lost faith in Makefiles.
-Most recently, when I was looking for multi-language mono-repository frameworkslike [Bazel](https://bazel.build/), the shortcomings were evident in terms of scalability and flexibility.
+Most recently, when I was looking for multi-language mono-repository frameworks like [Bazel](https://bazel.build/), the shortcomings were evident in terms of scalability and flexibility.
 For mono-language projects, modern languages come with their own package managers, e.g. [`poetry`](https://python-poetry.org/) or [`uv`](https://docs.astral.sh/uv/) for Python, [`cargo`](https://doc.rust-lang.org/cargo/index.html) for Rust and [`sbt`](https://www.scala-sbt.org/) for Scala.
 I still find Makefiles useful for less modern programming languages and documentation, e.g. LaTeX.
 But for daily glue work, I am now looking for something different.
